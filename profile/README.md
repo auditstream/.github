@@ -30,7 +30,7 @@ Single-row `UPDATE` throughput on PostgreSQL 19: `−7%` limited by the disk, `�
 | Target | Status | Details |
 | :--- | :--- | :--- |
 | **PostgreSQL** | **Supported & tested** | PostgreSQL 15–19 (verified 15.20–19.0), PgBouncer 1.26, Neon, and Supabase |
-| **MySQL** | Evaluating | Not supported yet — PostgreSQL is the only supported database |
+| **MySQL** | [Demand-gated](https://auditstream.dev/docs/roadmap/#out-of-scope-and-demand-gated) | Not supported yet — PostgreSQL is the only supported database |
 | **TypeScript SDK** | **Supported** | `@auditstream/*` for Prisma 7, Drizzle, Next.js 16, Hono, and Express |
 | **Python SDK** | Planned | No native SDK yet — works today via [`psycopg` and SQL comments](https://auditstream.dev/docs/python/) |
 | **Plain SQL** | **Supported** | Any language or driver (Go, Ruby, Java, `psql`) via [SQL comments or `set_config`](https://auditstream.dev/docs/plain-sql/) |
@@ -44,6 +44,7 @@ Single-row `UPDATE` throughput on PostgreSQL 19: `−7%` limited by the disk, `�
 | [`auditstream/auditstream`](https://github.com/auditstream/auditstream) | Rust engine & CLI, normative `spec/`, conformance fixtures, handbook |
 | [`auditstream/auditstream-js`](https://github.com/auditstream/auditstream-js) | TypeScript SDKs: [`@auditstream/node`](https://www.npmjs.com/package/@auditstream/node), [`@auditstream/prisma`](https://www.npmjs.com/package/@auditstream/prisma), [`@auditstream/drizzle`](https://www.npmjs.com/package/@auditstream/drizzle) |
 | [`auditstream/site`](https://github.com/auditstream/site) | Documentation & site ([auditstream.dev](https://auditstream.dev)) |
+| [`auditstream/auditstream-lab`](https://github.com/auditstream/auditstream-lab) | Integrated tests of the published CLI and SDK against real PostgreSQL and PgBouncer |
 | [`auditstream/homebrew-tap`](https://github.com/auditstream/homebrew-tap) | Official Homebrew formula (`brew install auditstream/tap/auditstream`) |
 
 ---
