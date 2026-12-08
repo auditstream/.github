@@ -11,9 +11,9 @@ Auditstream records **who** changed **what** at the database level with full `be
 
 **No 24/7 consumer daemon. No WAL replication slots. No new infrastructure.**
 
-Single-row `UPDATE` throughput on PostgreSQL 19: `−7%` limited by the disk, `−73%` limited by the CPU · `2.4M` PgBouncer tx with `0` actor leaks · [Benchmarks](https://auditstream.dev/docs/evidence/)
+Single-row `UPDATE` throughput on PostgreSQL 19: hidden by the disk when commits wait for it, `−73%` when the CPU is the limit · `4.5M` PgBouncer transactions, `0` failed, `0` actor leaks · [Benchmarks](https://auditstream.dev/docs/benchmarks/)
 
-→ **[auditstream.dev](https://auditstream.dev)** · **[Docs](https://auditstream.dev/docs/)** · **[Quickstart](https://auditstream.dev/docs/getting-started/)** · **[TypeScript SDK](https://auditstream.dev/docs/typescript/)** · **[Evidence](https://auditstream.dev/docs/evidence/)** · **[Specification](https://auditstream.dev/docs/contract/)**
+→ **[auditstream.dev](https://auditstream.dev)** · **[Docs](https://auditstream.dev/docs/)** · **[Quickstart](https://auditstream.dev/docs/getting-started/)** · **[TypeScript SDK](https://auditstream.dev/docs/typescript/)** · **[Benchmarks](https://auditstream.dev/docs/benchmarks/)** · **[Specification](https://auditstream.dev/docs/wire-format/)**
 
 ---
 
@@ -30,7 +30,7 @@ Single-row `UPDATE` throughput on PostgreSQL 19: `−7%` limited by the disk, `�
 | Target | Status | Details |
 | :--- | :--- | :--- |
 | **PostgreSQL** | **Supported & tested** | PostgreSQL 15–19 (verified 15.20–19.0), PgBouncer 1.26, Neon, and Supabase |
-| **MySQL** | [Demand-gated](https://auditstream.dev/docs/roadmap/#out-of-scope-and-demand-gated) | Not supported yet — PostgreSQL is the only supported database |
+| **MySQL** | [Waiting for demand](https://auditstream.dev/docs/roadmap/#waiting-for-demand) | Not supported yet — PostgreSQL is the only supported database |
 | **TypeScript SDK** | **Supported** | `@auditstream/*` for Prisma 7, Drizzle, Next.js 16, Hono, and Express |
 | **Python SDK** | Planned | No native SDK yet — works today via [`psycopg` and SQL comments](https://auditstream.dev/docs/python/) |
 | **Plain SQL** | **Supported** | Any language or driver (Go, Ruby, Java, `psql`) via [SQL comments or `set_config`](https://auditstream.dev/docs/plain-sql/) |
